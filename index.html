@@ -1,93 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Portfolio - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
 </head>
 <body>
     <header>
         <nav>
-            <div class="nav-container">
-                <h1 class="logo">NierCoder</h1>
-                <ul class="nav-menu">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+            <div class="logo">NierCoder</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
             </div>
         </nav>
     </header>
 
-    <section id="hero" class="hero">
-        <div class="container">
+    <section id="hero">
+        <div class="hero-content">
             <h1>Welcome to My Portfolio</h1>
-            <p>Discover my work and passion for web development</p>
+            <p>I'm a passionate developer creating amazing web experiences</p>
+            <a href="#about" class="btn">Learn More</a>
         </div>
     </section>
 
-    <section id="about" class="section">
+    <section id="about">
         <div class="container">
             <h2>About Me</h2>
             <div class="about-content">
-                <img src="me.png" alt="My Picture" class="profile-pic">
-                <p>Welcome to my portfolio! I'm a college student passionate about web development and technology. This site showcases my projects and skills.</p>
+                <div class="about-text">
+                    <p>I'm a full-stack developer with a passion for creating beautiful and functional web applications. With expertise in HTML, CSS, and JavaScript, I bring ideas to life through clean code and innovative design.</p>
+                    <a href="about.html" class="btn">Read More</a>
+                </div>
+                <div class="about-image">
+                    <img src="profile.jpeg" alt="Profile Picture" onerror="this.style.display='none'">
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="projects" class="section">
+    <section id="highlights">
         <div class="container">
-            <h2>My Projects</h2>
+            <h2>Highlights</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Fast, Accessible Sites</h3>
+                        <p>Performance-first builds with accessibility in mind and polished UI components.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Modern Tooling</h3>
+                        <p>Experience with React, Node.js, and deployment workflows for reliable releases.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Design Collaboration</h3>
+                        <p>Design-to-code workflow, prototyping, and component-driven interfaces.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <h3>HTML5</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 95%"></div></div>
+                </div>
+                <div class="skill">
+                    <h3>CSS3</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+                </div>
+                <div class="skill">
+                    <h3>JavaScript</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+                </div>
+                <div class="skill">
+                    <h3>React</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+                </div>
+                <div class="skill">
+                    <h3>Node.js</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 75%"></div></div>
+                </div>
+                <div class="skill">
+                    <h3>Python</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 70%"></div></div>
+                </div>
+                <div>
+                    <div class="skill">
+                        <h3>Java</h3>
+                        <div class="progress-bar"><div class="progress" style="width: 100%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects-preview">
+        <div class="container">
+            <h2>Featured Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
                     <h3>Project 1</h3>
-                    <p>A GUI App built with JavaFX framework.</p>
+                    <p>A stunning web application built with modern technologies.</p>
+                    <a href="projects.html" class="btn">View Details</a>
                 </div>
                 <div class="project-card">
                     <h3>Project 2</h3>
-                    <p>An interactive portfolio page demonstrating modern web design.</p>
+                    <p>An innovative solution for everyday problems.</p>
+                    <a href="projects.html" class="btn">View Details</a>
                 </div>
                 <div class="project-card">
                     <h3>Project 3</h3>
-                    <p>A responsive website for a local business.</p>
+                    <p>A creative design that pushes boundaries and expectations.</p>
+                    <a href="projects.html" class="btn">View Details</a>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <section id="skills" class="section">
-        <div class="container">
-            <h2>Skills</h2>
-            <div class="skills-list">
-                <div class="skill"><i class="fab fa-html5"></i> HTML</div>
-                <div class="skill"><i class="fab fa-css3-alt"></i> CSS</div>
-                <div class="skill"><i class="fab fa-js-square"></i> JavaScript</div>
-                <div class="skill"><i class="fas fa-mobile-alt"></i> Responsive Design</div>
-                <div class="skill"><i class="fab fa-git-alt"></i> Git</div>
-                <div class="skill"><i class="fas fa-brain"></i> Problem Solving</div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section">
-        <div class="container">
-            <h2>Contact Me</h2>
-            <p>Feel free to reach out!</p>
-            <p>Email: salahhabash38@gmail.com</p>
-            <p>Github: https://github.com/NierCoder</p>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+            <p>&copy; 2024 NierCoder. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Twitter</a>
+            </div>
         </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
